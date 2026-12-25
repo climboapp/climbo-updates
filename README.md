@@ -6,4 +6,4 @@ Climbo 应用内更新清单与发布资产仓库（不含源码）。
 - `data_manifest.json`：题库数据包清单
 - APK 与数据包见 Releases 资产
 
-当前版本：2.34.0（versionCode 102），迁移到 GitHub 后的第一次应用内自动更新测试版。
+当前版本：2.35.0（versionCode 103），更新包瘦身版（应用内更新约 2.3 MiB）；首次安装请下载 Releases 里的完整版 `Climbo-2.35.0.apk`，瘦身版 `Climbo-2.35.0-slim.apk` 供应用内更新。
