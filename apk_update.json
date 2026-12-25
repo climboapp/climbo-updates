@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 103,
-  "versionName": "2.35.0",
-  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.35.0/Climbo-2.35.0-slim.apk",
-  "size": 2400827,
-  "sha256": "9ed5cc83ce798c0317061af74aa00684380fd57a6148745b6d3906012e2b95cb",
-  "notes": "更新包瘦身，下载快很多。\n题库与词库沿用本机已有数据。\n学习记录与数据保持不变。",
-  "publishedAt": "2026-12-25T21:04:41Z"
+  "versionCode": 104,
+  "versionName": "2.36.0",
+  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.36.0/Climbo-2.36.0-slim.apk",
+  "size": 2433599,
+  "sha256": "2f042a7f35e60017dc54e6afd2bc19c0a89d5875249781ca4cebef2ab90097c4",
+  "notes": "背词复习自动摊开，不怕积压爆量。\n同步更省电，自动备份能恢复了。\n界面分刷题与背单词，启动更快。",
+  "publishedAt": "2026-12-25T22:04:25Z"
 }
