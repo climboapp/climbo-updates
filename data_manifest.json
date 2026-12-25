@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "dataVersion": "5d52a2671399",
+  "generatedAt": "2026-12-25T18:36:44Z",
+  "minVersionCode": 10,
+  "files": [
+    {
+      "id": "meta",
+      "kind": "meta",
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/meta.json",
+      "size": 36342,
+      "sha256": "cffd573ebcbe61b13718195b9dfe06c9fa13f9c0bdcd9ca5caeacce3b30067b6"
+    },
+    {
+      "id": "med-0",
+      "kind": "med",
+      "subject": 0,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-0.zip",
+      "size": 5375399,
+      "sha256": "69273db13bc5bfc01b283e5f790524d8ad3179c3c4bb0cc9226d4539fc5cdf6b"
+    },
+    {
+      "id": "med-1",
+      "kind": "med",
+      "subject": 1,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-1.zip",
+      "size": 3040704,
+      "sha256": "982c7e06b2b529c5b22661b7e93b789aa03af5214f6ea1d57ea733392683bcfd"
+    },
+    {
+      "id": "med-2",
+      "kind": "med",
+      "subject": 2,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-2.zip",
+      "size": 2205584,
+      "sha256": "77ba55f78f255042cdbecaccef3123a6f32ed908a852a961ba6bf40e0a802637"
+    },
+    {
+      "id": "med-3",
+      "kind": "med",
+      "subject": 3,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-3.zip",
+      "size": 4054016,
+      "sha256": "9f9a76d261738dcb80c4e566112a611de335fc326488878b20512dc36e18f8c9"
+    },
+    {
+      "id": "med-4",
+      "kind": "med",
+      "subject": 4,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-4.zip",
+      "size": 1034689,
+      "sha256": "f15e9cc066d7dadece8d3b375f0a6d821794053dfdada2cfda3d34285cbf283c"
+    },
+    {
+      "id": "med-5",
+      "kind": "med",
+      "subject": 5,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-5.zip",
+      "size": 641832,
+      "sha256": "8bba539d77514849982e62fa2f4eed1c7934ac308680002cc3d1761af9e8466f"
+    },
+    {
+      "id": "med-6",
+      "kind": "med",
+      "subject": 6,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-6.zip",
+      "size": 473390,
+      "sha256": "cacd5c5605e753949ebf2a4fc78f52630d00675d58965f80403a535ff37e1202"
+    },
+    {
+      "id": "med-7",
+      "kind": "med",
+      "subject": 7,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-7.zip",
+      "size": 330486,
+      "sha256": "f7a915eb4bc37c5ffeb1e4bb95f411dfe79d496cfe9afe6d42cb3898dda24217"
+    },
+    {
+      "id": "med-8",
+      "kind": "med",
+      "subject": 8,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-8.zip",
+      "size": 675605,
+      "sha256": "f739ec914d444d4c1f1ac4f264cd4993f90a5b3899a937a0a78ed4175562fb45"
+    },
+    {
+      "id": "med-9",
+      "kind": "med",
+      "subject": 9,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-9.zip",
+      "size": 18261973,
+      "sha256": "7900b3510576c91d0008a225caaa488d5396b4a59cb792b218eb409a24a7f542"
+    },
+    {
+      "id": "med-10",
+      "kind": "med",
+      "subject": 10,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-10.zip",
+      "size": 110766,
+      "sha256": "992e1c9bd85287a9e5a99b64befd5af4b83ac06f067d9f5a4355df1eae7a9a5c"
+    },
+    {
+      "id": "med-11",
+      "kind": "med",
+      "subject": 11,
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/med-11.zip",
+      "size": 829568,
+      "sha256": "914f579287eb4217525698bd20f0ead1067fb1686f773caeede05aaed335ec4a"
+    },
+    {
+      "id": "english",
+      "kind": "english",
+      "url": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/english.zip",
+      "size": 3071166,
+      "sha256": "3c26eb30249423a6d5f17ca958ed6d6de52bef13fc09e91f126be6394de3a775"
+    }
+  ]
+}
