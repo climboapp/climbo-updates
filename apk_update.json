@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 102,
-  "versionName": "2.34.0",
-  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.34.0/Climbo-2.34.0.apk",
-  "size": 81355389,
-  "sha256": "9a003352b7d350017526490f8f524ab4ef6395206b3081def23309b70e8ad706",
-  "notes": "迁移到 GitHub 后的第一次自动更新测试。\n功能与题库保持不变。\n学习记录与数据保持不变。",
-  "publishedAt": "2026-12-25T20:31:57Z"
+  "versionCode": 103,
+  "versionName": "2.35.0",
+  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.35.0/Climbo-2.35.0-slim.apk",
+  "size": 2400827,
+  "sha256": "9ed5cc83ce798c0317061af74aa00684380fd57a6148745b6d3906012e2b95cb",
+  "notes": "更新包瘦身，下载快很多。\n题库与词库沿用本机已有数据。\n学习记录与数据保持不变。",
+  "publishedAt": "2026-12-25T21:04:41Z"
 }
