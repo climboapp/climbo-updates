@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 101,
+  "versionName": "2.33.0",
+  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.33.0/Climbo-2.33.0.apk",
+  "size": 81355389,
+  "sha256": "f4facb3896904dc866457bdaad825a16302d9c5ca93922cd191d0705a228d4fd",
+  "notes": "更新渠道迁移到 GitHub。\n后续版本将通过 GitHub 更新。\n学习记录与数据保持不变。",
+  "publishedAt": "2026-12-25T20:03:39Z"
+}
