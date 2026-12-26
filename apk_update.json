@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 104,
-  "versionName": "2.36.0",
-  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.36.0/Climbo-2.36.0-slim.apk",
-  "size": 2433599,
-  "sha256": "2f042a7f35e60017dc54e6afd2bc19c0a89d5875249781ca4cebef2ab90097c4",
-  "notes": "背词复习自动摊开，不怕积压爆量。\n同步更省电，自动备份能恢复了。\n界面分刷题与背单词，启动更快。",
-  "publishedAt": "2026-12-25T22:04:25Z"
+  "versionCode": 105,
+  "versionName": "2.37.0",
+  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.37.0/Climbo-2.37.0-slim.apk",
+  "size": 2436356,
+  "sha256": "26f2d419a54eda8fcecd4b051edd009adb13aa16287d6daddccc8f6e670ab224",
+  "notes": "过时老题会标出来，复习时少出现。\n听力与例句语音包搬到新服务器了。\n双设备登录过期的问题缓解了。",
+  "publishedAt": "2026-12-26T04:14:46Z"
 }
