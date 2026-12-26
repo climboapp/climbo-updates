@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 109,
-  "versionName": "2.39.1",
-  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.39.1/Climbo-2.39.1-slim.apk",
-  "size": 2515946,
-  "sha256": "3c8f889ba5ff67b6cc1fd592b44494cf3334aa1c833a84359eb8bb16ee363eb7",
-  "notes": "已学词导入只对本人账号生效。\n其他账号照常背词，不受影响。",
-  "publishedAt": "2026-12-26T10:14:35Z"
+  "versionCode": 110,
+  "versionName": "2.39.2",
+  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.39.2/Climbo-2.39.2-slim.apk",
+  "size": 2532330,
+  "sha256": "09032fc768fb04722b797907f191f4640565a2ba9a6ac76357584fcf87e7abcd",
+  "notes": "不挂 VPN 也能检查更新和下载了。\n更新与题库标注自动走国内备用源。\n学习记录与数据保持不变。",
+  "publishedAt": "2026-12-26T10:42:43Z"
 }
