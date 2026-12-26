@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 105,
-  "versionName": "2.37.0",
-  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.37.0/Climbo-2.37.0-slim.apk",
+  "versionCode": 106,
+  "versionName": "2.38.0",
+  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.38.0/Climbo-2.38.0-slim.apk",
   "size": 2436356,
-  "sha256": "26f2d419a54eda8fcecd4b051edd009adb13aa16287d6daddccc8f6e670ab224",
-  "notes": "过时老题会标出来，复习时少出现。\n听力与例句语音包搬到新服务器了。\n双设备登录过期的问题缓解了。",
-  "publishedAt": "2026-12-26T04:14:46Z"
+  "sha256": "03f6f19f533bda5d3cb2822adf3ed1e77be59182dfa1f9228bdf982f8e20d669",
+  "notes": "双设备轮流掉线会自动登回了。\n手动登录一次即可，之后不用管。\n学习记录与数据保持不变。",
+  "publishedAt": "2026-12-26T08:06:36Z"
 }
