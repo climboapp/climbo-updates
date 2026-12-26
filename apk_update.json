@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 107,
-  "versionName": "2.38.1",
-  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.38.1/Climbo-2.38.1-slim.apk",
-  "size": 2436356,
-  "sha256": "1fa33919f0da5d7a463aa7a7f97c76749394429864eaf62975d5e4d0cc83633f",
-  "notes": "背单词切换综合/医学范围立即生效了。\n单词发音播不了的问题修好了。\n学习记录与数据保持不变。",
-  "publishedAt": "2026-12-26T08:58:45Z"
+  "versionCode": 108,
+  "versionName": "2.39.0",
+  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.39.0/Climbo-2.39.0-slim.apk",
+  "size": 2515946,
+  "sha256": "f9d9afedb09b48634cbce9ab5c363423af7c405c7e1703bb7533f41f2c0f2501",
+  "notes": "医学复习每天100题，重要题先排。\n英语题不再安排复习，错题本手动看。\n单词复习更轻快，不背已学词已导入。",
+  "publishedAt": "2026-12-26T09:43:51Z"
 }
