@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 113,
-  "versionName": "2.39.5",
-  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.39.5/Climbo-2.39.5-slim.apk",
+  "versionCode": 114,
+  "versionName": "2.39.6",
+  "apkUrl": "https://github.com/climboapp/climbo-updates/releases/download/v2.39.6/Climbo-2.39.6-slim.apk",
   "size": 2532330,
-  "sha256": "a241ee1b32600c4186a111617fc5b920a18bb245fba61ed6b79e251373b46e9d",
-  "notes": "背单词选认识后发现记错，答案页可点「记错了」改回来，记错的词排到本批结尾再复习。\n看答案时例句也会自动朗读，设置「声音」里可关。\n学习记录与数据保持不变。",
-  "publishedAt": "2026-12-27T09:36:32Z"
+  "sha256": "cabbf95d95903dbc46d06510750ff247f8dfbdfa30cca6be435c543ec7f75f20",
+  "notes": "背单词答案页「下一词」和「记错了」换了位置，用着更顺手。\n学习记录与数据保持不变。",
+  "publishedAt": "2026-12-27T09:59:23Z"
 }
